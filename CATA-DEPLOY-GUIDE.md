@@ -2,7 +2,7 @@
 
 ## Estado actual
 
-✅ Groq API Key: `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`
+✅ Groq API Key: `gsk_YOUR_ACTUAL_KEY_HERE`
 ✅ Firestore: `cata-memory` en `nam5`
 ✅ GCP Project: activo con créditos
 ✅ Código: listo para deployar
@@ -26,7 +26,7 @@
 Crea un archivo llamado `.env.local` (NO lo subes a GitHub):
 
 ```
-GROQ_API_KEY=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
+GROQ_API_KEY=gsk_YOUR_ACTUAL_KEY_HERE
 GOOGLE_APPLICATION_CREDENTIALS=/app/firebase-credentials.json
 FIRESTORE_PROJECT_ID=tu-project-id
 FIRESTORE_DATABASE_ID=cata-memory
@@ -86,7 +86,7 @@ session
    - **Concurrency:** 100
 6. En **Environment variables**, agrega:
    ```
-   GROQ_API_KEY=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
+   GROQ_API_KEY=gsk_YOUR_ACTUAL_KEY_HERE
    ```
 7. En **Secrets**, agrega Firebase credentials:
    - Click **"Reference a secret"**
@@ -109,7 +109,7 @@ gcloud run deploy cata-assistant \
   --region us-central1 \
   --memory 2Gi \
   --timeout 3600 \
-  --set-env-vars GROQ_API_KEY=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 \
+  --set-env-vars GROQ_API_KEY=gsk_YOUR_ACTUAL_KEY_HERE \
   --update-secrets GOOGLE_APPLICATION_CREDENTIALS=firebase-creds:latest \
   --allow-unauthenticated
 ```
