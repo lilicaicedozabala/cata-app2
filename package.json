@@ -1,0 +1,35 @@
+{
+  "name": "cata-whatsapp-assistant",
+  "version": "2.0.0",
+  "description": "CATA - Personal AI Assistant for Lili via WhatsApp, powered by Groq API and Firestore",
+  "main": "cata-app.js",
+  "scripts": {
+    "start": "node cata-app.js",
+    "dev": "nodemon cata-app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "whatsapp",
+    "groq",
+    "firestore",
+    "ai",
+    "assistant"
+  ],
+  "author": "Lili Caicedo",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "whatsapp-web.js": "^1.26.1",
+    "qrcode-terminal": "^0.12.0",
+    "groq-sdk": "^0.7.0",
+    "firebase-admin": "^13.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.0.0"
+  }
+}
